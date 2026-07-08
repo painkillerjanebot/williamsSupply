@@ -1,0 +1,7 @@
+export default [
+  {
+    files: ['**/*.ts', '**/*.tsx'],
+    language: 'typescript',
+    ignores: [],
+  },
+]
